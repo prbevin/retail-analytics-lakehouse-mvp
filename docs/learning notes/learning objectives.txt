@@ -1,0 +1,5 @@
+1. Learn distributed processing using Spark
+2. Learn Databricks Lakehouse architecture
+3. Implement orchestration using Airflow
+4. Implement analytics engineering using dbt
+5. Build AI-powered data products
